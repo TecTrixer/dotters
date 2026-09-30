@@ -13,7 +13,7 @@
 "ghostty/config.ghostty" = "~/.config/ghostty/config.ghostty"
 
 [hyprland.files]
-"hyprland/hyprland.conf" = "~/.config/hypr/hyprland.conf"
+"hyprland/hyprland.lua" = "~/.config/hypr/hyprland.lua"
 "hyprland/hyprland-portals.conf" = "~/.config/xdg-desktop-portal/hyprland-portals.conf"
 "hyprland/dunstrc" = "~/.config/dunst/dunstrc"
 "hyprland/rofi.rasi" = "~/.config/rofi/config.rasi"
