@@ -18,6 +18,7 @@
 "hyprland/dunstrc" = "~/.config/dunst/dunstrc"
 "hyprland/rofi.rasi" = "~/.config/rofi/config.rasi"
 "hyprland/hyprlock.conf" = "~/.config/hypr/hyprlock.conf"
+"hyprland/hypridle.conf" = "~/.config/hypr/hypridle.conf"
 "hyprland/wpaperd.toml" = "~/.config/wpaperd/config.toml"
 "hyprland/waybar" = "~/.config/waybar/config"
 "hyprland/waybar.css" = "~/.config/waybar/style.css"

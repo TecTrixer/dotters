@@ -56,6 +56,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("waybar")                                 -- top bar
     hl.exec_cmd("synology-drive")                         -- synology drive sync
     hl.exec_cmd("hyprshade auto")                         -- blue light filter
+    hl.exec_cmd("hypridle")
 end)
 
 ------------------------------------------------------------
